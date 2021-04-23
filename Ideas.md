@@ -183,6 +183,20 @@ use those.
 * [GameBoy Zero EZ-GBA DIY kiy](https://www.renegadelabs.net/product/gameboy-zero-ez-gba-diy-kit/)
 * [PiGRRL](https://learn.adafruit.com/pigrrl-zero)
 
+#### badusb / duckyscript / payloads
 
-
+- [good rubber-ducky payloads](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payloads)
+- [quick UAC disable (via ducky script)](https://github.com/JonnyBanana/QuickUACk)
+- [another UAC disable method](https://github.com/125K/UAC_Bypass_HID)
+- [Atmel bytecode)](https://github.com/mame82/duckencoder.py (python port of original encoder)
+- [outputs normal arduino C code (written in javascript)](https://github.com/Dukweeno/Duckuino)
+- [C port that outputs directly pi gadget data (instead of bin payload for atmel)](https://github.com/ossiozac/Raspberry-Pi-Zero-Rubber-Ducky-Duckberry-Pi)
+- [a port to direct android HID signals (it's java too, but works totally different)](https://github.com/mayankmetha/Rucky)
+- [port to very cheap digispark](https://github.com/justcallmekoko/Tinyduck)
+- [convert ducky script to regula python](https://github.com/CedArctic/ducky2python)
+- [you can put scripts on SD, and htis can read it without pre-encoding it - direct port of encoder to arduino](https://github.com/Creased/arducky)
+- [similar, for differnt setup](https://github.com/toolsprods/ArDucky)
+- [port to circuitpython (again it can run directly on the microcontroller)](https://github.com/ShayBox/CircuitPython-DuckyScript)
+- [the actual language is pretty simple](https://docs.hak5.org/hc/en-us/articles/360010555153-Ducky-Script-the-USB-Rubber-Ducky-language)
+- [there are other "payload languages" too](https://docs.hak5.org/hc/en-us/articles/360049449314-Ducky-Script-Command-Reference)
 
