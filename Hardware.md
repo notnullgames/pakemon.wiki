@@ -31,3 +31,4 @@ This is headless device that can do badusb stuff, and be controlled from the tra
 ## thumbdrive
 
 - [MCU-32 virtual keyboard Badusb Leonardo USB ATMEGA32U4](https://www.aliexpress.com/item/1005001392862719.html)
+- can be programmed with circuitpython or arduino to interpret ducky script directly, or pre-encode a payload for it
