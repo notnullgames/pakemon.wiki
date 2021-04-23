@@ -199,4 +199,7 @@ use those.
 - [port to circuitpython (again it can run directly on the microcontroller)](https://github.com/ShayBox/CircuitPython-DuckyScript)
 - [the actual language is pretty simple](https://docs.hak5.org/hc/en-us/articles/360010555153-Ducky-Script-the-USB-Rubber-Ducky-language)
 - [there are other "payload languages" too](https://docs.hak5.org/hc/en-us/articles/360049449314-Ducky-Script-Command-Reference)
+- [windows frontend we could replicate/make mroe game-like](https://ducktoolkit.com/payload/windows)
+- [stealth run example](https://www.winhelponline.com/blog/run-bat-files-invisibly-without-displaying-command-prompt/)
+- [putting exe in powershell](https://truesecdev.wordpress.com/2016/03/15/embedding-exe-files-into-powershell-scripts/)
 
