@@ -26,3 +26,8 @@ This is headless device that can do badusb stuff, and be controlled from the tra
 
 * $10 - [pi-zero-w](https://www.raspberrypi.org/products/raspberry-pi-zero-w/)
 * $20 - [UPS power](https://www.aliexpress.com/item/32954180664.html?spm=2114.search0302.3.9.69cd3c36la2eDi&ws_ab_test=searchweb0_0,searchweb201602_0,searchweb201603_0,ppcSwitch_0&algo_pvid=aeb00137-ee67-4916-813d-8221e5e66385&algo_expid=aeb00137-ee67-4916-813d-8221e5e66385-1)
+
+
+## thumbdrive
+
+- [MCU-32 virtual keyboard Badusb Leonardo USB ATMEGA32U4](https://www.aliexpress.com/item/1005001392862719.html)
