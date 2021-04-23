@@ -188,7 +188,7 @@ use those.
 - [good rubber-ducky payloads](https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Payloads)
 - [quick UAC disable (via ducky script)](https://github.com/JonnyBanana/QuickUACk)
 - [another UAC disable method](https://github.com/125K/UAC_Bypass_HID)
-- [Atmel bytecode)](https://github.com/mame82/duckencoder.py (python port of original encoder)
+- [Atmel bytecode (python port of original encoder)](https://github.com/mame82/duckencoder.py)
 - [outputs normal arduino C code (written in javascript)](https://github.com/Dukweeno/Duckuino)
 - [C port that outputs directly pi gadget data (instead of bin payload for atmel)](https://github.com/ossiozac/Raspberry-Pi-Zero-Rubber-Ducky-Duckberry-Pi)
 - [a port to direct android HID signals (it's java too, but works totally different)](https://github.com/mayankmetha/Rucky)
