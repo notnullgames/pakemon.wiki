@@ -18,7 +18,7 @@ This looks like a gameboy, with a couple extra buttons. This is the primary targ
 - hook UPS to pi
 - plug rtl-sdr into USB hub
 - use rpitx for transmit
-- chop up controller to fit in gameboy form-factor
+- chop up controller to fit in gameboy form-factor or use i2c with port-expander
 
 ## keychain
 
