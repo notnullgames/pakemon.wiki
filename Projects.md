@@ -18,7 +18,7 @@ This team should be people who know linux stuff (and specifically pi) and their 
 
 ### pakemon
 
-This team should be people who know love/lua fairly well, with a focus on keeping the memory/cpu footprinmt light
+This team should be people who know love/lua fairly well, with a focus on keeping the memory/cpu footprint light and making a fun collection of mini-games.
 
 - love/lua, with no deps on system other than love
 - unencrypted UDP socket (to cut down on other C/lua system dependencies) to communicate with trainer. I wrote demo code for this, but it needs to be expanded.
@@ -26,6 +26,7 @@ This team should be people who know love/lua fairly well, with a focus on keepin
 - efficient unloading of unused scenes and stuff, which I think is mostly done, but keep it that way
 - socket handling should be as async as possible as to not lock up the graphic thread: this needs work
 - will attempt to compile for web, which might also reaquire a proxy to websocket (that pakemon-os team should help with), and little code-tweaks.
+- tutorials for practical use of pakemon, in the form of cut-scenes (like in pokemon or a retro RPG) or videos
 
 
 ### trainer
