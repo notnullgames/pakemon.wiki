@@ -1,6 +1,6 @@
 Pakémon is a big project, with a few sub-projects. This is a break-down of the sub-projects, and what sort of teams we could use working on them. There will be a lot of overlap, for example I do all of these, now.
 
-## projects
+---
 
 - pakemon-os - the stuff needed to make pakemon/trainer work, like badusb, startup scripts for fast boot into pakemon, overlays & drivers, etc.
 - pakemon - cute game-looking frontend
