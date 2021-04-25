@@ -1,5 +1,7 @@
 Pakémon is a big project, with a few sub-projects. This is a break-down of the sub-projects, and what sort of teams we could use working on them. There will be a lot of overlap, for example @konsumer does all of these, now.
 
+![Pakemon Network Diagram](https://github.com/notnullgames/pakemon/blob/main/mockups/pakemon-v0.png?raw=true)
+
 ---
 
 - pakemon-os - the stuff needed to make pakemon/trainer work, like badusb, startup scripts for fast boot into pakemon, overlays & drivers, etc.
