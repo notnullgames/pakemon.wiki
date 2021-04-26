@@ -4,10 +4,10 @@ Pakémon is a big project, with a few sub-projects. This is a break-down of the 
 
 ---
 
-- pakemon-os - the stuff needed to make pakemon/trainer work, like badusb, startup scripts for fast boot into pakemon, overlays & drivers, etc.
-- pakemon - cute game-looking frontend
-- trainer - backend for pakemon, interface/controller to ratattas and anything else local (modifying boot for badusb, etc), interfaces with pakemon-os too
-- ratatta - payload manager (on target machine) collects/hatches eggs and send output to trainer
+- [pakemon-os](https://github.com/notnullgames/pakemon-os) - the stuff needed to make pakemon/trainer work, like badusb, startup scripts for fast boot into pakemon, overlays & drivers, etc.
+- [pakemon](https://github.com/notnullgames/pakemon) - cute game-looking frontend
+- [trainer](https://github.com/notnullgames/trainer) - backend for pakemon, interface/controller to ratattas and anything else local (modifying boot for badusb, etc), interfaces with pakemon-os too
+- [ratatta](https://github.com/notnullgames/rattata) - payload manager (on target machine) collects/hatches eggs and send output to trainer
 - egg - single program/payload for doing something (on target machine)
 
 
