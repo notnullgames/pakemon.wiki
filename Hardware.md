@@ -26,10 +26,12 @@ Or another (possibly better/cheaper plan)
 - $1.50 - [16 I/O i2c bi-directional port-expander](https://www.aliexpress.com/item/4001289554149.html)
 - $7 - [input board](https://www.aliexpress.com/item/32878808986.html)
 - $6.50 - [GB case kit](https://www.aliexpress.com/i/32816252415.html)
-- $13 - [cheap LCD](https://www.aliexpress.com/item/1005001426045914.html)
+- $6.50 - [cheap LCD](https://www.aliexpress.com/item/1005001365870895.html)
 - $10 - [pi-zero-w](https://www.raspberrypi.org/products/raspberry-pi-zero-w/)
-- $20 - [UPS power](https://www.aliexpress.com/item/32954180664.html)
+- $2 - [UPS power](https://www.aliexpress.com/item/1005001566595177.html)
 - $1.50 [Nrf24l01 2.4ghz Transceiver](https://www.aliexpress.com/item/4000310539048.html)
+
+You'd also need a 18650 battery, but this gets the price ~$35 without the battery!
 
 ## keychain
 
