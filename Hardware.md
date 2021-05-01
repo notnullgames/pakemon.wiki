@@ -29,13 +29,14 @@ Or another (possibly better/cheaper plan)
 - $13 - [cheap LCD](https://www.aliexpress.com/item/1005001426045914.html)
 - $10 - [pi-zero-w](https://www.raspberrypi.org/products/raspberry-pi-zero-w/)
 - $20 - [UPS power](https://www.aliexpress.com/item/32954180664.html)
+- $1.50 [Nrf24l01 2.4ghz Transceiver](https://www.aliexpress.com/item/4000310539048.html)
 
 ## keychain
 
 This is headless device that can do badusb stuff, and be controlled from the trainer, in the field. No frontend, should be fairly autonomous and/or remote-controlled.
 
 * $10 - [pi-zero-w](https://www.raspberrypi.org/products/raspberry-pi-zero-w/)
-* $20 - [UPS power](https://www.aliexpress.com/item/32954180664.html?spm=2114.search0302.3.9.69cd3c36la2eDi&ws_ab_test=searchweb0_0,searchweb201602_0,searchweb201603_0,ppcSwitch_0&algo_pvid=aeb00137-ee67-4916-813d-8221e5e66385&algo_expid=aeb00137-ee67-4916-813d-8221e5e66385-1)
+* $20 - [UPS power](https://www.aliexpress.com/item/32954180664.html)
 
 
 ## thumbdrive
