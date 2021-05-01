@@ -26,7 +26,7 @@ Or another (possibly better/cheaper plan)
 - $1.50 - [16 I/O i2c bi-directional port-expander](https://www.aliexpress.com/item/4001289554149.html)
 - $7 - [input board](https://www.aliexpress.com/item/32878808986.html)
 - $6.50 - [GB case kit](https://www.aliexpress.com/i/32816252415.html)
-- $4.75 - [cheap LCD](https://www.aliexpress.com/item/4000654251979.html) there are also touch-options for a couple bucks more. [This](https://www.aliexpress.com/item/1005001365870895.html) also costs a dollar more, but might be easier to work with, includes touch, and has 3 hardware buttons next to screen.
+- $4.75 - [cheap LCD](https://www.aliexpress.com/item/4000654251979.html) there are also touch-options for a couple bucks more. [This](https://www.aliexpress.com/item/1005001365870895.html) also costs a dollar more, but might be easier to work with, includes touch, and has 3 hardware buttons next to screen. Another option might be [this one](https://www.aliexpress.com/item/33039351669.html)
 - $10 - [pi-zero-w](https://www.raspberrypi.org/products/raspberry-pi-zero-w/)
 - $2 - [UPS power](https://www.aliexpress.com/item/1005001566595177.html)
 - $1.50 [Nrf24l01 2.4ghz Transceiver](https://www.aliexpress.com/item/4000310539048.html)
