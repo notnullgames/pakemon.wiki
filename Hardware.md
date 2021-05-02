@@ -30,6 +30,7 @@ Or another (possibly better/cheaper plan)
 - $10 - [pi-zero-w](https://www.raspberrypi.org/products/raspberry-pi-zero-w/)
 - $2 - [UPS power](https://www.aliexpress.com/item/1005001566595177.html)
 - $1.50 [Nrf24l01 2.4ghz Transceiver](https://www.aliexpress.com/item/4000310539048.html)
+- $1 - [i2c volt-meter](https://www.aliexpress.com/item/33047166203.html) to get battery levels. make sure software mostly sleeps (like wake and take a reading every 5s or less)
 
 You'd also need a 18650 battery, but this gets the price ~$35 without the battery!
 
